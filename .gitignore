@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data / outputs
+runs/
+session_raw/
+*.npy
+*.npz
+*.csv
+*.tsv
+*.parquet
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+
+# Figures/build artifacts
+figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db

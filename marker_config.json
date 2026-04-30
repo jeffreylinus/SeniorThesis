@@ -1,0 +1,67 @@
+{
+    "_comment": [
+        "Marker top-left corner positions in WORLD coordinates (metres).",
+        "World frame: origin at bottom-left of assembled surface,",
+        "  x = right,  y = up.",
+        "",
+        "Assembled tile layout (each tile is US Letter, portrait):",
+        "",
+        "    Tile 0 (top-left)   |  Tile 1 (top-right)",
+        "    --------------------+---------------------",
+        "    Tile 2 (bottom-left)|  Tile 3 (bottom-right)",
+        "",
+        "Full surface: 431.8 mm wide  x  558.8 mm tall.",
+        "",
+        "To update a marker position:",
+        "  1. Measure from the BOTTOM-LEFT corner of the full assembled surface",
+        "     to the TOP-LEFT corner of the black marker square.",
+        "  2. Convert to metres (e.g. 150 mm = 0.150).",
+        "  3. x = distance rightward,  y = distance upward."
+    ],
+
+    "aruco_dict": "DICT_4X4_50",
+    "marker_size_m": 0.04,
+
+    "markers": {
+        "0": {
+            "label": "Tile 0 (top-left page), marker near TOP-LEFT corner of page",
+            "top_left_x_m": 0.02,
+            "top_left_y_m": 0.54
+        },
+        "1": {
+            "label": "Tile 0 (top-left page), marker near BOTTOM-RIGHT corner of page",
+            "top_left_x_m": 0.16,
+            "top_left_y_m": 0.33
+        },
+        "2": {
+            "label": "Tile 1 (top-right page), marker near BOTTOM-LEFT corner of page",
+            "top_left_x_m": 0.23,
+            "top_left_y_m": 0.33
+        },
+        "3": {
+            "label": "Tile 1 (top-right page), marker near TOP-RIGHT corner of page",
+            "top_left_x_m": 0.36,
+            "top_left_y_m": 0.54
+        },
+        "4": {
+            "label": "Tile 2 (bottom-left page), marker near TOP-LEFT corner of page",
+            "top_left_x_m": 0.02,
+            "top_left_y_m": 0.26
+        },
+        "5": {
+            "label": "Tile 2 (bottom-left page), marker near BOTTOM-RIGHT corner of page",
+            "top_left_x_m": 0.16,
+            "top_left_y_m": 0.06
+        },
+        "6": {
+            "label": "Tile 3 (bottom-right page), marker near BOTTOM-LEFT corner of page",
+            "top_left_x_m": 0.23,
+            "top_left_y_m": 0.06
+        },
+        "7": {
+            "label": "Tile 3 (bottom-right page), marker near TOP-RIGHT corner of page",
+            "top_left_x_m": 0.36,
+            "top_left_y_m": 0.26
+        }
+    }
+}
